@@ -1,0 +1,7 @@
+selector,model,best_f1_group_cv,best_params
+all_features,logreg,0.6302176846799272,"{""model__penalty"": ""l2"", ""model__C"": 1}"
+all_features,extra_trees,0.626179888223232,"{""model__n_estimators"": 400, ""model__min_samples_split"": 5, ""model__min_samples_leaf"": 4, ""model__max_features"": ""sqrt"", ""model__max_depth"": 4, ""model__bootstrap"": true}"
+all_features,svm_rbf,0.6251082251082251,"{""model__gamma"": 0.001, ""model__C"": 0.3}"
+extra_trees_importance,logreg,0.6196536796536797,"{""model__penalty"": ""l2"", ""model__C"": 0.003}"
+anova_top_25,gradient_boosting,0.603030303030303,"{""model__subsample"": 1.0, ""model__n_estimators"": 400, ""model__min_samples_leaf"": 4, ""model__max_depth"": 2, ""model__learning_rate"": 0.1}"
+anova_top_25,logreg,0.573416149068323,"{""model__penalty"": ""l2"", ""model__C"": 0.1}"
